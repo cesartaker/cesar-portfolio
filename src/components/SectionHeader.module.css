@@ -1,0 +1,21 @@
+.header {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.eyebrow {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--magenta);
+  }
+  
+  .line {
+    flex: 1;
+    height: 1px;
+    background: var(--teal-line);
+  }
